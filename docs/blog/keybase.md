@@ -10,7 +10,7 @@ tags:
 $ keybase id wispaelis
 ✔ public key fingerprint: 3696 F7E9 CA76 E400 99EA 40E8 6915 EE19 6785 1835
 ✔ "ayvacs" on github: https://gist.github.com/ayvacs/91943fba4897b3f1a4115ebfbe23230d
-✔ admin of ave.is-a.dev via HTTPS: https://ave.is-a.dev/keybase.txt
+✔ admin of ayvacs.com via HTTPS: https://ayvacs.com/keybase.txt
 ✔ admin of gba.js.org via HTTPS: https://gba.js.org/keybase.txt
 ✔ admin of simple-pip.js.org via HTTPS: https://simple-pip.js.org/keybase.txt
 ```
@@ -40,10 +40,10 @@ For me, my laptop trusted my phone; which trusted my GitHub profile. My laptop t
 
 Connecting a social handle or a domain to Keybase doesn't work by just pasting a token into your profile. This would be too easy to hack (i.e. if someone compromises your social media page, it would be easy for them to proclaim they're just about anybody!) Instead, it requires a **bidirectional cryptographic proof**:
 
-1. **Outbound Claim**: My Keybase account signs a statement with my private key asserting: *"I, wispaelis on Keybase, own the GitHub account ayvacs and the domain ave.is-a.dev"*.
+1. **Outbound Claim**: My Keybase account signs a statement with my private key asserting: *"I, wispaelis on Keybase, own the GitHub account ayvacs and the domain ayvacs.com"*.
 2. **Inbound Verification**: I post that signed claim publicly in a place only the true owner can write to:
    - For GitHub: a public Gist under the [`ayvacs`](https://github.com/ayvacs) account.
-   - For websites: a hosted file at [`ave.is-a.dev/keybase.txt`](https://ave.is-a.dev/keybase.txt).
+   - For websites: a hosted file at [`ayvacs.com/keybase.txt`](https://ayvacs.com/keybase.txt).
 
 This matters because there's trust from both ends. Only I could possibly sign my outbound claim; only those who have access to a GitHub profile can post Gists to it; and only those who own a domain can add the required file to it. Therefore, I'm proving beyond a reasonable doubt that I am all three!
 

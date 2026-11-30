@@ -1,4 +1,4 @@
-<h1><a href="https://ave.is-a.dev/blog">ave.is-a.dev/blog</a></h1>
+<h1><a href="https://ayvacs.com/blog">ayvacs.com/blog</a></h1>
 
 The blog for my personal website, hosting software development blogs, interesting findings, and my 18-page research paper on Quantum Cryptography.
 
